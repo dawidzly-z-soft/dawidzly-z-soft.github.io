@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dawidzly-z-soft.github.io/sitemap.xml
